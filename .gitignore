@@ -1,0 +1,12 @@
+venv/
+env/
+.env
+
+__pychache__/
+
+.DS_Store
+Thumbs.db
+
+output/
+charts/
+
