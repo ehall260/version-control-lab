@@ -1,12 +1,9 @@
+# Python environment
 venv/
 env/
 .env
-
-__pychache__/
-
+.envrc
+.direnv/
+# System files
 .DS_Store
 Thumbs.db
-
-output/
-charts/
-
